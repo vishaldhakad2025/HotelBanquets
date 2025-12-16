@@ -1,0 +1,292 @@
+/* You can put this in your CSS file */
+.popup-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0,0,0,0.6);
+  z-index: 1000;
+}
+
+.popup-content {
+  background-color: white;
+  padding: 25px 45px;
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.popup-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.dashboard-popup {
+  padding: 5px 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+
+
+
+.welcomedash {
+  position: relative;
+  display: inline-block;
+  width: 100%;  /* adjust as per requirement */
+  text-align: center;
+}
+
+.dashboard-img {
+  width: 100%;
+  height: 450px;
+  filter: blur(4px) ;
+  display: block;
+  border-radius: 12px;
+}
+
+.dashboard-text {
+  position: absolute;
+  top: 40%;
+  color: #008b8b;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 45px;
+  /* font-weight: bold; */
+}
+
+
+.dashboard{
+  /* width: 100%; */
+  height: 50px;
+  /* border: 2px solid red; */
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  margin-left: 50px;
+  font-size: 40px;
+  font-weight: bold;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+/* === Dashboard Stats Container === */
+.stats-container {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 45px;
+  padding: 30px;
+  flex-wrap: wrap;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background: #fdfdfd;
+}
+
+/* Left content area */
+.stat-content {
+  width: 550px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* min-height: 200px; */
+}
+
+/* Welcome title */
+.content-titles {
+  font-size: 30px;
+text-align: center;
+  font-weight: 600;
+  color: #333;
+  /* margin-bottom: 16px; */
+  letter-spacing: 0.3px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  /* gap: 12px; */
+  background: linear-gradient(135deg, #fdfdfd, #f8f9fb);
+  padding: 12px 18px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.content-titles::after {
+  content: "";
+  position: absolute;
+  top: 0; left: -100%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(0,0,0,0.04), transparent);
+  transform: skewX(-15deg);
+  transition: 0.6s;
+}
+
+.content-titles:hover::after {
+  left: 100%;
+}
+
+.content-titles2 {
+  font-size: 33.1px;
+  font-weight: 700;
+  font-family: "Poppins", Arial, sans-serif;
+  color: #111;
+  margin-top: 10px;
+}
+
+/* Cards container */
+.mystatcards {
+  /* padding-top: 40px; */
+  display: flex;
+  /* border: 2px solid blue; */
+  align-items: center;
+  flex-wrap: wrap;
+  /* border: 2px solid red; */
+  width: 600px;
+  height: 600px;
+  justify-content: center;
+}
+
+/* === Individual Stat Card === */
+.stat-card {
+  background: linear-gradient(145deg, #ffffff, #f6f7fb);
+  border-radius: 18px;
+  padding: 22px 20px;
+  margin: 35px;
+  text-align: start;
+  /* border: 2px solid blue; */
+  width: 260px;
+  /* height: 160px; */
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* Decorative gradient border glow */
+.stat-card::before {
+  /* width: 100%; */
+  
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 2px;
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.stat-card:hover::before {
+  opacity: 1;
+}
+
+/* Hover effect */
+.stat-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.15);
+}
+
+/* Title */
+.stat-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #444;
+  margin: 0;
+}
+
+/* Stat value */
+.stat-value {
+  font-size: 46px;
+  font-weight: 700;
+  color: #2575fc;
+  margin-top: 14px;
+  position: relative;
+}
+
+/* Futuristic glow effect for numbers */
+.stat-value::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 40%;
+  height: 4px;
+  background: linear-gradient(90deg, #2575fc, #6a11cb);
+  border-radius: 2px;
+  opacity: 0.7;
+
+
+}
+
+
+.dashboard-graph-div{
+  width: 40%;
+  /* display: flex; */
+  height: 600px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  /* border: 2px solid blue; */
+}
+
+.dashboard-graph-heading{
+  text-align: center;
+  font-size: 25px;
+  font-weight: 600;
+  color: #444;
+  margin-top: 40px;
+}
+
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .stats-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  .mystatcards {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .stat-card {
+
+    width: 75%;
+    /* max-width: 500px; */
+  }
+  .content-titles{
+    margin-top: 20px;
+    /* font-size: 30px; */
+  }
+  .dashboard-graph-div{
+  width: 100%;
+  height: 600px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  /* border: 2px solid blue; */
+}
+}
+
