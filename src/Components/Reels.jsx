@@ -42,7 +42,7 @@ const Reels = () => {
   useEffect(() => {
     const fetchHotels = async () => {
       try {
-        const res = await axios.get("https://hotel-banquet.nearprop.in/api/hotels/owner", {
+        const res = await axios.get("https://hotel-banquet.nearprop.com/api/hotels/owner", {
           headers: {
             Authorization: `Bearer ${token}`,
           },
@@ -66,7 +66,7 @@ const Reels = () => {
       return;
     }
     try {
-      const res = await axios.get(`https://hotel-banquet.nearprop.in/api/rooms/${hotelId}`, {
+      const res = await axios.get(`https://hotel-banquet.nearprop.com/api/rooms/${hotelId}`, {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -107,8 +107,8 @@ const Reels = () => {
     setError(null);
     try {
       const url = hotelId
-        ? `https://hotel-banquet.nearprop.in/api/reels/${hotelId}/`
-        : "https://hotel-banquet.nearprop.in/api/reels/all";
+        ? `https://hotel-banquet.nearprop.com/api/reels/${hotelId}/`
+        : "https://hotel-banquet.nearprop.com/api/reels/all";
 
       const res = await axios.get(url);
       console.log("Reels API response:", res.data);
@@ -167,7 +167,7 @@ const Reels = () => {
     setError(null);
     try {
       const res = await axios.get(
-        `https://hotel-banquet.nearprop.in/api/reels/${reelId}/comments?page=${page}&limit=10`,
+        `https://hotel-banquet.nearprop.com/api/reels/${reelId}/comments?page=${page}&limit=10`,
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -243,7 +243,7 @@ const Reels = () => {
   //     return;
   //   }
 
-  //   const requestUrl = `https://hotel-banquet.nearprop.in/api/reels/${reelId}/view`;
+  //   const requestUrl = `https://hotel-banquet.nearprop.com/api/reels/${reelId}/view`;
   //   console.log(reelId)
   //   // console.log(`Attempting PATCH request to ${requestUrl} with token: ${token.substring(0, 10)}...`);
 
@@ -371,7 +371,7 @@ const Reels = () => {
   const toggleLike = async (reelId) => {
     try {
       await axios.post(
-        `https://hotel-banquet.nearprop.in/api/reels/${reelId}/like`,
+        `https://hotel-banquet.nearprop.com/api/reels/${reelId}/like`,
         {},
         {
           headers: {
@@ -411,7 +411,7 @@ const Reels = () => {
     try {
       console.log("Posting comment for reel:", reelId, "with text:", commentText);
       const res = await axios.post(
-        `https://hotel-banquet.nearprop.in/api/reels/${reelId}/comment`,
+        `https://hotel-banquet.nearprop.com/api/reels/${reelId}/comment`,
         { comment: commentText },
         {
           headers: {
@@ -505,7 +505,7 @@ const Reels = () => {
     try {
       setMessage("");
       const res = await axios.post(
-        "https://hotel-banquet.nearprop.in/api/reels/",
+        "https://hotel-banquet.nearprop.com/api/reels/",
         formData,
         {
           headers: {
@@ -536,7 +536,7 @@ const Reels = () => {
       const confirmDelete = window.confirm("Are you sure to delete reel?");
       if (!confirmDelete) return; //
       const response = await axios.delete(
-        `https://hotel-banquet.nearprop.in/api/reels/${id}`,
+        `https://hotel-banquet.nearprop.com/api/reels/${id}`,
         {
           headers: {
             Authorization: `Bearer ${token}`,

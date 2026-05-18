@@ -14,7 +14,7 @@
 //   const [loadingLogin, setLoadingLogin] = useState(false);
 //   const navigate = useNavigate();
 
-//   const baseUrl = "https://hotel-banquet.nearprop.in";
+//   const baseUrl = "https://hotel-banquet.nearprop.com";
 
 //   // Check if user is already logged in
 //   const token = localStorage.getItem("token");
@@ -178,7 +178,7 @@ const Login = () => {
   const [loadingLogin, setLoadingLogin] = useState(false);
   const navigate = useNavigate();
 
-  const baseUrl = "https://hotel-banquet.nearprop.in";
+  const baseUrl = "https://hotel-banquet.nearprop.com";
 
   // Already logged in → Dashboard
   const token = localStorage.getItem("token");

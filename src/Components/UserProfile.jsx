@@ -4,7 +4,7 @@ import { toast, ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import "./UserProfile.css";
 
-const url = "https://hotel-banquet.nearprop.in";
+const url = "https://hotel-banquet.nearprop.com";
 
 function UserProfile() {
   const [profile, setProfile] = useState(null);

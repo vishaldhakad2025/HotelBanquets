@@ -22,7 +22,7 @@ const Rooms = () => {
     const fetchRooms = async () => {
       try {
         const res = await axios.get(
-          "https://hotel-banquet.nearprop.in/api/hotels/owner",
+          "https://hotel-banquet.nearprop.com/api/hotels/owner",
           { headers }
         );
 

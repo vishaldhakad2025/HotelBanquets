@@ -27,7 +27,7 @@ const UpdateRoom = () => {
     const fetchRoom = async () => {
       try {
         const res = await axios.get(
-          `https://hotel-banquet.nearprop.in/api/rooms/${id}`,
+          `https://hotel-banquet.nearprop.com/api/rooms/${id}`,
           {
             headers: { Authorization: `Bearer ${token}` },
           }
@@ -132,7 +132,7 @@ const UpdateRoom = () => {
       });
 
       const res = await axios.put(
-        `https://hotel-banquet.nearprop.in/api/rooms/${id}`,
+        `https://hotel-banquet.nearprop.com/api/rooms/${id}`,
         data,
         {
           headers: {

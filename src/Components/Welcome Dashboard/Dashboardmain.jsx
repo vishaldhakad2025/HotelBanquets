@@ -9,7 +9,7 @@ import dashboard from "../../assets/dashboard.jpg"
 import { Link } from 'react-router-dom';
 
 
-const API_BASE = 'https://hotel-banquet.nearprop.in';
+const API_BASE = 'https://hotel-banquet.nearprop.com';
 
 
 function Dashboardmain() {

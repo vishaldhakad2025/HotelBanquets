@@ -21,7 +21,7 @@ const DefaultImage =
   "https://cdn.pixabay.com/photo/2021/12/18/06/13/bar-6878056_1280.jpg";
 
 const API_CONFIG = {
-  baseUrl: "https://hotel-banquet.nearprop.in",
+  baseUrl: "https://hotel-banquet.nearprop.com",
 };
 
 const HotelDetails = () => {

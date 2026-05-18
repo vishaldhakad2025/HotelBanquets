@@ -5,7 +5,7 @@ import axios from "axios";
 import "./UpdateForm.css";
 
 const API_CONFIG = {
-  baseUrl: "https://hotel-banquet.nearprop.in",
+  baseUrl: "https://hotel-banquet.nearprop.com",
 };
 
 const UpdateForm = () => {

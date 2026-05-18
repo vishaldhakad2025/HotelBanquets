@@ -20,7 +20,7 @@ const RoomDetails = () => {
     const fetchRoom = async () => {
       try {
         const res = await axios.get(
-          `https://hotel-banquet.nearprop.in/api/rooms/${id}`
+          `https://hotel-banquet.nearprop.com/api/rooms/${id}`
         );
         setRoom(res.data.data);
       } catch (err) {
@@ -39,7 +39,7 @@ const RoomDetails = () => {
 
     try {
       const response = await axios.delete(
-        `https://hotel-banquet.nearprop.in/api/rooms/${id}`,
+        `https://hotel-banquet.nearprop.com/api/rooms/${id}`,
         {
           headers: { Authorization: `Bearer ${token}` },
         }

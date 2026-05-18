@@ -38,7 +38,7 @@
 //   const navigate = useNavigate();
 
 
-//   const baseUrl = "https://hotel-banquet.nearprop.in";
+//   const baseUrl = "https://hotel-banquet.nearprop.com";
 
 
 //   const handleChange = (e) => {
@@ -652,7 +652,7 @@ const Register = () => {
   const [isFormValid, setIsFormValid] = useState(false);
   const navigate = useNavigate();
 
-  const baseUrl = "https://hotel-banquet.nearprop.in";
+  const baseUrl = "https://hotel-banquet.nearprop.com";
 
   // Validation functions
   const validateField = (name, value) => {

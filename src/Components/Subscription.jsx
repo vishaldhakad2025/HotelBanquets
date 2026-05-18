@@ -11,6 +11,8 @@ import "./Subscription.css";
 
 Modal.setAppElement("#root");
 
+const RAZORPAY_KEY = import.meta.env.VITE_RAZORPAY_KEY || "rzp_test_LoJiA2mTb0THiq";
+
 const Subscription = () => {
   const [plans, setPlans] = useState([]);
   const [hotels, setHotels] = useState([]);
@@ -94,7 +96,7 @@ const Subscription = () => {
       setLoading(true);
       setError(null);
       try {
-        const plansRes = await axios.get("https://hotel-banquet.nearprop.in/api/subscriptions/plans");
+        const plansRes = await axios.get("https://hotel-banquet.nearprop.com/api/subscriptions/plans");
         if (plansRes.data.success) {
           setPlans(plansRes.data.data);
         } else {
@@ -106,14 +108,14 @@ const Subscription = () => {
         setLoading(false);
       }
       fetchData(
-        "https://hotel-banquet.nearprop.in/api/hotels/owner",
+        "https://hotel-banquet.nearprop.com/api/hotels/owner",
         setHotels,
         setHotelsLoading,
         setHotelsError,
         true
       );
       fetchData(
-        "https://hotel-banquet.nearprop.in/api/banquet-halls/owner",
+        "https://hotel-banquet.nearprop.com/api/banquet-halls/owner",
         setBanquets,
         setBanquetsLoading,
         setBanquetsError,
@@ -205,7 +207,7 @@ const Subscription = () => {
     setCouponLoading(true);
     setCouponError(null);
     try {
-      const res = await axios.get(`https://hotel-banquet.nearprop.in/api/coupons/${couponCode}`);
+      const res = await axios.get(`https://hotel-banquet.nearprop.com/api/coupons/${couponCode}`);
       if (!res.data.data.planFor || res.data.data.planFor === selectedPlan.planFor) {
         setCouponInfo(res.data.data);
 
@@ -323,7 +325,7 @@ const Subscription = () => {
 
       console.log("Purchase payload:", payload);
       // const res = await axios.post(
-      //   "https://hotel-banquet.nearprop.in/api/subscriptions/plans/purchase",
+      //   "https://hotel-banquet.nearprop.com/api/subscriptions/plans/purchase",
       //   payload,
       //   {
       //     headers: {
@@ -345,7 +347,7 @@ const Subscription = () => {
         return;
       }
       const options = {
-        key: "rzp_test_LoJiA2mTb0THiq",
+        key: RAZORPAY_KEY,
         amount: Math.floor(totalAmount * 100), // Convert rupees to paise
         currency: 'INR',
         name: "Hotel Banquet",
@@ -354,7 +356,7 @@ const Subscription = () => {
         handler: async function (response) {
           try {
             const purchaseRes = await axios.post(
-              "https://hotel-banquet.nearprop.in/api/subscriptions/plans/purchase",
+              "https://hotel-banquet.nearprop.com/api/subscriptions/plans/purchase",
               payload,
               {
                 headers: {

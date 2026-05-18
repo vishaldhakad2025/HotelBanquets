@@ -3,7 +3,7 @@
 // import axios from 'axios';
 // import './AddProperty.css';
 
-// const baseurl = "https://hotel-banquet.nearprop.in";
+// const baseurl = "https://hotel-banquet.nearprop.com";
 // const GOOGLE_MAPS_API_KEY = 'AIzaSyAepBinSy2JxyEvbidFz_AnFYFsFlFqQo4';
 
 // // Google Maps Location Picker Component
@@ -1386,7 +1386,7 @@ import axios from 'axios';
 import { useNavigate } from 'react-router-dom'; // सिर्फ redirect के लिए
 import './AddProperty.css';
 
-const baseurl = "https://hotel-banquet.nearprop.in";
+const baseurl = "https://hotel-banquet.nearprop.com";
 const GOOGLE_MAPS_API_KEY = 'AIzaSyAepBinSy2JxyEvbidFz_AnFYFsFlFqQo4';
 
 // Google Maps Location Picker Component (बिल्कुल वैसा ही)

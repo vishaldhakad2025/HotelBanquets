@@ -13,7 +13,7 @@ import {
 } from "recharts";
 
 const API_CONFIG = {
-  baseUrl: "https://hotel-banquet.nearprop.in",
+  baseUrl: "https://hotel-banquet.nearprop.com",
 };
 
 const COLORS = ["#0088FE", "#FF8042"];

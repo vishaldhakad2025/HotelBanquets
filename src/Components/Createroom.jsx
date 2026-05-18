@@ -27,7 +27,7 @@
 //     const fetchHotels = async () => {
 //       try {
 //         const res = await axios.get(
-//           "https://hotel-banquet.nearprop.in/api/hotels/owner",
+//           "https://hotel-banquet.nearprop.com/api/hotels/owner",
 //           {
 //             headers: { Authorization: `Bearer ${token}` },
 //           }
@@ -107,7 +107,7 @@
 //   //     console.log("📦 Payload:", payload);
 
 //   //     const res = await axios.post(
-//   //       "https://hotel-banquet.nearprop.in/api/rooms",
+//   //       "https://hotel-banquet.nearprop.com/api/rooms",
 //   //       payload,
 //   //       {
 //   //         headers: {
@@ -193,7 +193,7 @@
 //       console.log("➡️ Creating room with hotelId:", hotelId);
 
 //       const res = await axios.post(
-//         "https://hotel-banquet.nearprop.in/api/rooms",
+//         "https://hotel-banquet.nearprop.com/api/rooms",
 //         data,
 //         {
 //           headers: {
@@ -397,7 +397,7 @@ const Createroom = () => {
     const fetchHotels = async () => {
       try {
         const res = await axios.get(
-          "https://hotel-banquet.nearprop.in/api/hotels/owner",
+          "https://hotel-banquet.nearprop.com/api/hotels/owner",
           { headers: { Authorization: `Bearer ${token}` } }
         );
         setSelecthotel(res.data.data.hotels);
@@ -477,7 +477,7 @@ const Createroom = () => {
       formData.images.forEach((f) => data.append("images", f));
       formData.videos.forEach((f) => data.append("videos", f));
 
-      await axios.post("https://hotel-banquet.nearprop.in/api/rooms", data, {
+      await axios.post("https://hotel-banquet.nearprop.com/api/rooms", data, {
         headers: {
           Authorization: `Bearer ${token}`,
           "Content-Type": "multipart/form-data",

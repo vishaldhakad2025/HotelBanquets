@@ -6,7 +6,7 @@ import { faHeart, faComment, faUser } from '@fortawesome/free-solid-svg-icons';
 import { motion, AnimatePresence } from 'framer-motion';
 import './Dashboard.css';
 
-const API_BASE = 'https://hotel-banquet.nearprop.in';
+const API_BASE = 'https://hotel-banquet.nearprop.com';
 
 const SkeletonCard = () => (
   <div className="skeleton-card">
