@@ -231,7 +231,7 @@ const Dashboard = () => {
                             ) : (
                               <div className="property-footer">
                                 <span>Capacity: {item.capacity}</span>
-                                <span>Price/Event: ₹{item.seasonalPrice.summer}</span>
+                                <span>Price/Event: ₹{item.seasonalPrice?.summer ?? 'N/A'}</span>
                               </div>
                             )}
                           </div>
